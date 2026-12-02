@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url>
-<loc>http://localhost:3000</loc>
+<loc>https://mc-masters.com</loc>
 <lastmod>2026-12-01T23:33:46.931Z</lastmod>
 </url>
 <url>
-<loc>http://localhost:3000/about</loc>
+<loc>https://mc-masters.com/about</loc>
 <lastmod>2026-12-01T23:33:46.931Z</lastmod>
 </url>
 <url>
-<loc>http://localhost:3000/contact</loc>
+<loc>https://mc-masters.com/contact</loc>
 <lastmod>2026-12-01T23:33:46.931Z</lastmod>
 </url>
 <url>
-<loc>http://localhost:3000/terms</loc>
+<loc>https://mc-masters.com/terms</loc>
 <lastmod>2026-12-01T23:33:46.931Z</lastmod>
 </url>
 <url>
-<loc>http://localhost:3000/privacy</loc>
+<loc>https://mc-masters.com/privacy</loc>
 <lastmod>2026-12-01T23:33:46.931Z</lastmod>
 </url>
 <url>
-<loc>http://localhost:3000/disclaimer</loc>
+<loc>https://mc-masters.com/disclaimer</loc>
 <lastmod>2026-12-01T23:33:46.931Z</lastmod>
 </url>
 </urlset>
