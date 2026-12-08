@@ -8,7 +8,8 @@
 
 /* ===== Design tokens: change colors and sizes here ===== */
 :root {
-  --bg: #1a1a1a;
+  --bg: #141426;/*#1a1a1a;*/
+  --item-bg: #383f4d; /*#3c3c52;*//*#1a1a1a;*/
   --surface: #141d2d; /*#272a18*/
   --border: #dde5e0;
   --text: #e1e900;
@@ -61,6 +62,7 @@ h2 {
 }
 
 p {
+  font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   margin: 0 0 1rem;
   color: var(--muted);
   font-size: 1.05rem;
@@ -170,6 +172,7 @@ button {
   background: var(--surface);
   border-radius: 8px;
   padding: .4rem .8rem;
+  color: white;
 }
 
 @media (min-width: 640px) {
@@ -288,7 +291,7 @@ button {
   align-items: center;
   gap: .35rem;
   padding: .8rem .4rem;
-  background: var(--bg);
+  background: var(--item-bg);
   border: 2px solid transparent;
   border-radius: 10px;
   color: var(--text);
@@ -641,4 +644,8 @@ button {
   border: 1px solid var(--border);
   border-radius: 8px;
   background: var(--surface);
+}
+
+.uses {
+  color: rgb(168, 168, 168);
 }

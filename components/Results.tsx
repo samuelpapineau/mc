@@ -24,7 +24,7 @@ export default function Results({ result }: { result: SolveResult | null }) {
       <p className="note">
         Put the first item in the left anvil slot and the second in the right. XP is counted from level 0 for each step.
       </p>
-      <AdSlot name="afterResults" />
+      {/*<AdSlot name="afterResults" />*/}
     </div>
   );
 }

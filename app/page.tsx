@@ -5,7 +5,7 @@ import AdSlot from "@/components/AdSlot";
 import { site } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: { absolute: `Minecraft Enchantment Order Calculator | ${site.name}` },
+  title: { absolute: `Minecraft Enchantment Order Calculator` },
   description: "Free Minecraft anvil calculator. Choose any item, pick your enchantments, and get the cheapest order to combine them with the XP cost of every step.",
   alternates: { canonical: "/" },
 };
@@ -21,24 +21,26 @@ export default function Home() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <PageIntro title="MINECRAFT ENCHANTMENT ORDER CALCUALTOR">
-        CHOOSE AN ITEM, PICK THE ENCHANTMENTS YOU WANT, AND GET THE CHEAPEST ORDER TO COMBINE THEM IN AN ANVIL.
+        Choose an item, pick the enchantments you want, and get the cheapest order to combine them in an anvil.
       </PageIntro>
+      <br></br>
       <Calculator />
       <article className="guide">
+      <br></br>
         {/* <AdSlot name="top" /> */}
-        <h2>HOW THE ORDER IS CALCULATED</h2>
+        <h2>How the ordser is calculated</h2>
         <p>
-          EVERY ANVIL USE MAKES THE NEXT ONE MORE EXPENSIVE. AN ITEM THAT HAS BEEN THROUGH THE ANVIL
-          CARRIES A PRIOR-WORK PENALTY THAT DOUBLES WITH EACH USE, AND THE PENALTY IS ADDED TO THE COST OF
-          THE NEXT STEP. THIS CALCULATOR TESTS EVERY WAY OF GROUPING YOUR ENCHANTMENTS INTO BOOKS AND
-          COMBINING THEM, THEN SHOWS THE ORDER WITH THE LOWEST TOTAL COST.
+          Every anvil use makes the next one more expensive. An item that has been through the anvil carries a 
+          prior-work penalty that doubles with each use, and the penalty is added to the cost of the next step. 
+          This calculator tests every way of grouping your enchantments into books and combining them, then shows 
+          the order with the lowest total cost.
         </p>
 
-        <h2>TIPS FOR LOWER COSTS</h2>
+        <h2>Tips for lower costs</h2>
         <p>
-          COMBINE BOOKS WITH EACH OTHER BEFORE ADDING THEM TO YOUR ITEM, KEEP THE ITEM ITSELF OUT OF THE ANVIL
-          AS LONG AS YOU CAN, AND NEVER LET A SINGLE STEP REACH 40 LEVELS, BECAUSE THE ANVIL REFUSES IT AS
-          "TOO EXPENSIVE". RESULTS HERE FOLLOW JAVA EDITION RULES; BEDROCK EDITION COSTS DIFFER SLIGHTLY.
+          Combine books with each other before adding them to your item, keep the item itself out of the anvil
+          As long as you can, and never let a single step reach 40 levels, because the anvil refuses it as
+          "Too expensive". Results here follow java edition rules; bedrock edition costs differ slightly.
         </p>
       </article>
       {/* <AdSlot name="content" /> */}

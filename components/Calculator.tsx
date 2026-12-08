@@ -85,7 +85,7 @@ export default function Calculator() {
             <>
               <label className="field">
                 Times it has been through an anvil
-                <select value={uses} onChange={(e) => setUses(Number(e.target.value))}>
+                <select className="uses" value={uses} onChange={(e) => setUses(Number(e.target.value))}>
                   {[0, 1, 2, 3, 4, 5, 6].map((n) => <option key={n} value={n}>{n}</option>)}
                 </select>
               </label>
