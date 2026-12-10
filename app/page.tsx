@@ -20,7 +20,7 @@ export default function Home() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <PageIntro title="MINECRAFT ENCHANTMENT ORDER CALCUALTOR">
+      <PageIntro title="MINECRAFT ENCHANTMENT ORDER CALCULATOR">
         Choose an item, pick the enchantments you want, and get the cheapest order to combine them in an anvil.
       </PageIntro>
       <br></br>
@@ -28,7 +28,7 @@ export default function Home() {
       <article className="guide">
       <br></br>
         {/* <AdSlot name="top" /> */}
-        <h2>How the ordser is calculated</h2>
+        <h2>How the order is calculated</h2>
         <p>
           Every anvil use makes the next one more expensive. An item that has been through the anvil carries a 
           prior-work penalty that doubles with each use, and the penalty is added to the cost of the next step. 
