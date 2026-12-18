@@ -13,6 +13,7 @@
   --surface: #141d2d; /*#272a18*/
   --border: #dde5e0;
   --text: #e1e900;
+  --title: #e1e900;
   --muted: #afafaf;
   --accent: #92a000;
   --accent-dark: #c9fb00;
@@ -23,6 +24,7 @@
   --pick-one-border: #f0dca3;
   --radius: 12px;
   --max: 920px;
+  --highlight: white;
 }
 
 /* ===== Base ===== */
@@ -66,7 +68,6 @@ p {
   margin: 0 0 1rem;
   color: var(--muted);
   font-size: 1.05rem;
-  max-width: 60ch;
 }
 
 a {
@@ -77,6 +78,41 @@ button {
   font: inherit;
   cursor: pointer;
 }
+
+blockquote {
+  color: white;
+  padding-top: 32px;
+  padding-bottom: 32px;
+}
+
+table {
+  color: rgb(187, 187, 187);
+  padding-top: 32px;
+  padding-bottom: 32px;
+}
+
+table strong{
+  color: var(--title);
+}
+
+table th{
+  color: var(--highlight);
+}
+
+ul {
+  color: var(--muted);
+  padding-top: 32px;
+  padding-bottom: 32px;
+}
+
+ul strong{
+  color: var(--title);
+}
+
+ul li{
+  padding-bottom: 16px;
+}
+
 
 :focus-visible {
   outline: 3px solid #7bbf80;
@@ -561,7 +597,9 @@ button {
 /* Text content */
 .guide,
 .legal {
-  max-width: 70ch;
+  width: 100%;
+  justify-self: stretch;
+  align-self: stretch
 }
 
 .guide {

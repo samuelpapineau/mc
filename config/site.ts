@@ -17,6 +17,7 @@ export const nav = [
 
 export const footerLinks = [
   { href: "/about", label: "About" },
+  { href: "/best-enchants", label: "Best Enchants" },
   { href: "/contact", label: "Contact" },
   { href: "/terms", label: "Terms" },
   { href: "/privacy", label: "Privacy" },
